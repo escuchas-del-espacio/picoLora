@@ -1,0 +1,3 @@
+[submodule "sx126x_driver"]
+	path = sx126x_driver
+	url = https://github.com/ljn0099/sx126x_driver.git
