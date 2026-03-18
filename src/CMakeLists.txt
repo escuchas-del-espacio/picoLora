@@ -24,4 +24,7 @@ target_include_directories(pico_lora PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}
 )
 
+pico_enable_stdio_usb(pico_lora 1)
+pico_enable_stdio_uart(pico_lora 0)
+
 pico_add_extra_outputs(pico_lora)
